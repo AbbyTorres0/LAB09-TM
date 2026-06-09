@@ -1,0 +1,12 @@
+// ⚠️  ARCHIVO PLACEHOLDER — NO ES UN google-services.json VÁLIDO
+//
+// Reemplaza este archivo con tu propio google-services.json descargado
+// desde Firebase Console → Configuración del proyecto → Tus apps → Android.
+//
+// Pasos:
+//   1. console.firebase.google.com → tu proyecto → ⚙️ Configuración
+//   2. Pestaña "Tus apps" → app Android (paquete: com.ucsm.lab09)
+//   3. Descargar google-services.json
+//   4. Copiar al directorio app/ (reemplazando este archivo)
+//
+// Sin el archivo real, el proyecto NO compilará.
